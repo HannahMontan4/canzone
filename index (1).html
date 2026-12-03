@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wake Me Up When These Three Years End</title>
+  <style>
+    :root {
+      --bg: #121016;
+      --card: #1b1722;
+      --text: #f5f2fa;
+      --muted: #b5aec4;
+      --accent: #e5989b;
+      --accent-soft: rgba(229, 152, 155, 0.16);
+      --border: rgba(255, 255, 255, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 10px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #231b30 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(1.18rem, 4.2vw, 1.55rem);
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    .lyrics {
+      white-space: pre;
+      overflow-x: auto;
+      font-size: clamp(0.68rem, 2.55vw, 0.96rem);
+      line-height: 1.55;
+      color: var(--text);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .secret-box h2 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+    }
+
+    .secret-box p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    input[type="password"],
+    input[type="text"] {
+      flex: 1 1 180px;
+      padding: 12px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #120f18;
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: var(--accent);
+    }
+
+    button,
+    .drive-btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      background: var(--accent);
+      color: #161118;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    button:active,
+    .drive-btn:active {
+      transform: scale(0.98);
+    }
+
+    .error {
+      margin-top: 10px;
+      color: #ff8fa3;
+      font-size: 0.9rem;
+      min-height: 1.2em;
+    }
+
+    .unlock-area {
+      display: none;
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .unlock-area.unlocked {
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .drive-note {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <div class="eyebrow">Lyrics</div>
+      <h1>Wake Me Up When These Three Years End</h1>
+      <div class="lyrics">It started with your friend, or maybe your ex,
+Wondering if we'd ever move to the next.
+
+Wake me up when these three years end...
+
+Every nightmare chased me through the dark,
+Until I met u, u lit a spark.
+
+Wake me up when these three years end...
+
+I just want another hug, 
+no matter what it cost,
+Late video calls and bullshits are things i'll miss the most.
+
+So much space in so little time,
+I feel like I've known you my whole life.
+
+Wake me up when these three years end...
+
+I laugh because you swear you're not that vain,
+Though you consider, you're the Milky Way.
+
+Wake me up when these three years end...
+
+You think you're perfect, but trust me you're not,
+You're never right, and you complain a lot.
+
+Wake me up when these three years end...
+
+I just want another hug, 
+no matter what it cost,
+Late video calls and bullshits are things i'll miss the most.
+
+So much space in so little time,
+I feel like I've known you my whole life.
+
+Wake me up when these three years end..
+
+Catching what's wrong from a simple look,
+No secrets left, now I'm an open book.
+
+Wake me up when these three years end...
+
+U pack your bags, you're moving far away,
+And I'm searching for the words to say.
+
+Wake me up when these three years end...
+Wake me up when these three years end...
+Wake me up when these three years end...</div>
+    </article>
+
+    <section class="card secret-box" aria-label="Unlock song audio">
+      <div class="eyebrow">Secret Track</div>
+      <h2>Vuoi ascoltare la canzone?</h2>
+      <p>Inserisci la password per sbloccare il link diretto all'audio su Google Drive.</p>
+
+      <form id="unlock-form" class="form-row">
+        <input
+          id="password-input"
+          type="password"
+          placeholder="Inserisci la password..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Sblocca</button>
+      </form>
+
+      <div id="error-msg" class="error"></div>
+
+      <div id="unlock-area" class="unlock-area">
+        <span class="badge">Sbloccato</span>
+        <p class="drive-note"><strong>Wake Me Up When These Three Years End</strong> — aprirai l'audio direttamente su Google Drive.</p>
+        <a id="drive-link-btn" class="drive-btn" href="#" target="_blank" rel="noopener noreferrer">
+          Apri l'audio su Google Drive
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const SECRET_PASSWORD = "zero";
+    const DRIVE_FILE_ID = "1tP4aslJ1zUHwV8Fc1KhgQirnclpd1yrS";
+    const DRIVE_VIEW_URL = `https://drive.google.com/file/d/${DRIVE_FILE_ID}/view?usp=sharing`;
+
+    const form = document.getElementById("unlock-form");
+    const input = document.getElementById("password-input");
+    const errorMsg = document.getElementById("error-msg");
+    const unlockArea = document.getElementById("unlock-area");
+    const driveLinkBtn = document.getElementById("drive-link-btn");
+
+    driveLinkBtn.href = DRIVE_VIEW_URL;
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const entered = input.value.trim().toLowerCase();
+
+      if (entered === SECRET_PASSWORD.toLowerCase()) {
+        errorMsg.textContent = "";
+        unlockArea.classList.add("unlocked");
+      } else {
+        errorMsg.textContent = "Password sbagliata, riprova!";
+      }
+    });
+  </script>
+</body>
+</html>
